@@ -1,0 +1,16 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Diary AI screenshot placeholder</title>
+  <desc id="desc">Replace this placeholder with a real diary AI screenshot.</desc>
+  <rect width="1280" height="720" fill="#f8fafc"/>
+  <rect x="64" y="64" width="356" height="592" rx="28" fill="#111827"/>
+  <rect x="464" y="64" width="752" height="592" rx="28" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="108" y="128" width="220" height="34" rx="17" fill="#38bdf8"/>
+  <rect x="108" y="208" width="248" height="72" rx="20" fill="#1f2937"/>
+  <rect x="108" y="312" width="248" height="72" rx="20" fill="#1f2937"/>
+  <rect x="108" y="416" width="248" height="72" rx="20" fill="#1f2937"/>
+  <text x="512" y="148" fill="#111827" font-family="Arial, sans-serif" font-size="48" font-weight="800">AI Diary Agents</text>
+  <path d="M526 240 H1112 M526 294 H1010 M526 348 H1136 M526 448 H980 M526 502 H1080" stroke="#cbd5e1" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="1078" cy="548" r="46" fill="#a78bfa"/>
+  <circle cx="1134" cy="548" r="46" fill="#34d399"/>
+  <text x="64" y="692" fill="#64748b" font-family="Arial, sans-serif" font-size="22">docs/assets/screenshots/diary-ai.svg</text>
+</svg>

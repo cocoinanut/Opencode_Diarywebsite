@@ -1,0 +1,17 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Diary home screenshot placeholder</title>
+  <desc id="desc">Replace this placeholder with a real diary home screenshot.</desc>
+  <rect width="1280" height="720" fill="#fafaf9"/>
+  <text x="76" y="122" fill="#0f172a" font-family="Arial, sans-serif" font-size="56" font-weight="800">Relationship Diary</text>
+  <rect x="76" y="178" width="240" height="58" rx="18" fill="#111827"/>
+  <rect x="354" y="178" width="156" height="58" rx="18" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <rect x="76" y="292" width="512" height="228" rx="28" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <circle cx="126" cy="342" r="18" fill="#ec4899"/>
+  <rect x="632" y="292" width="512" height="228" rx="28" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <circle cx="682" cy="342" r="18" fill="#f97316"/>
+  <rect x="76" y="556" width="512" height="96" rx="24" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <rect x="632" y="556" width="512" height="96" rx="24" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="126" y="432" fill="#111827" font-family="Arial, sans-serif" font-size="42" font-weight="700">Wish List</text>
+  <text x="682" y="432" fill="#111827" font-family="Arial, sans-serif" font-size="42" font-weight="700">Conflict Notes</text>
+  <text x="76" y="682" fill="#64748b" font-family="Arial, sans-serif" font-size="22">docs/assets/screenshots/diary-home.svg</text>
+</svg>

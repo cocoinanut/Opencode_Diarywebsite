@@ -1,0 +1,14 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Draw game screenshot placeholder</title>
+  <desc id="desc">Replace this placeholder with a real draw game screenshot.</desc>
+  <rect width="1280" height="720" fill="#f8fafc"/>
+  <rect x="48" y="48" width="1184" height="624" rx="28" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="92" y="92" width="736" height="500" rx="22" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+  <path d="M190 428 C280 238 372 492 462 320 C548 154 626 424 730 218" stroke="#7c3aed" stroke-width="18" stroke-linecap="round"/>
+  <rect x="876" y="104" width="272" height="64" rx="18" fill="#ede9fe"/>
+  <rect x="876" y="196" width="272" height="64" rx="18" fill="#fce7f3"/>
+  <rect x="876" y="288" width="272" height="64" rx="18" fill="#dcfce7"/>
+  <rect x="876" y="480" width="272" height="72" rx="22" fill="#111827"/>
+  <text x="96" y="640" fill="#0f172a" font-family="Arial, sans-serif" font-size="34" font-weight="700">AI Draw Guessing Game</text>
+  <text x="876" y="625" fill="#64748b" font-family="Arial, sans-serif" font-size="22">docs/assets/screenshots/draw-game.svg</text>
+</svg>
